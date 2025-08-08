@@ -66,10 +66,11 @@ Lo emplearemos para que el menú principal deba mostrarse una y otra vez hasta q
 
 **Condicionales para cada opción (SI … ENTONCES … SINO … FIN_SI)**
 Controlan qué acción ejecutar según la opción ingresada, en el menú principal
-SI opción == 1 ENTONCES
-    <registrar nuevo curso>
-SINO SI opción == 2 ENTONCES
-    <mostrar todos los cursos y notas>
+1. SI opción == 1 ENTONCES
+   1.1 <registrar nuevo curso>
+1.2. SINO SI opción == 2 ENTONCES
+    1.2.1 <mostrar todos los cursos y notas>
+    
 **Marcadores de posición <acción> para indicar dónde irá la lógica detallada en las siguientes entregas**
 Representan la lógica que se desarrollará en siguientes fases del proyecto. Por ejemplo: <registrar nuevo curso>, <eliminar curso>. 
 
